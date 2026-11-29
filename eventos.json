@@ -3,50 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-11-28-velez-sarsfield-independiente",
-      "title": "Vélez Sarsfield vs Independiente",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-28T20:00:00-03:00",
-      "show_from": "2026-11-28T12:00:00-03:00",
-      "show_until": "2026-11-28T23:30:00-03:00",
-      "channel_names": [
-        "TNT Sports"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-28-velez-sonder-rosario",
-      "title": "Vélez vs Sonder Rosario",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-28T21:00:00-03:00",
-      "show_from": "2026-11-28T13:00:00-03:00",
-      "show_until": "2026-11-29T00:30:00-03:00",
-      "channel_names": [
-        "Fox Sports"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-28-instituto-river-plate",
-      "title": "Instituto vs River Plate",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-28T22:00:00-03:00",
-      "show_from": "2026-11-28T14:00:00-03:00",
-      "show_until": "2026-11-29T01:30:00-03:00",
-      "channel_names": [
-        "ESPN Premium"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-28-isaac-guevara-alan-mendoza",
-      "title": "Isaac Guevara vs Alan Mendoza",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-28T23:00:00-03:00",
-      "show_from": "2026-11-28T15:00:00-03:00",
-      "show_until": "2026-11-29T02:30:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
       "id": "agenda-2026-11-29-valencia-osasuna",
       "title": "Valencia vs Osasuna",
       "image": "imagenes/agenda.webp",
