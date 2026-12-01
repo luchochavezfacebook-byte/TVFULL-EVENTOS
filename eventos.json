@@ -3,50 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-11-30-lecce-atalanta",
-      "title": "Lecce vs Atalanta",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-30T14:30:00-03:00",
-      "show_from": "2026-11-30T06:30:00-03:00",
-      "show_until": "2026-11-30T18:00:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-30-cagliari-milan",
-      "title": "Cagliari vs Milan",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-30T16:45:00-03:00",
-      "show_from": "2026-11-30T08:45:00-03:00",
-      "show_until": "2026-11-30T20:15:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-30-espanyol-getafe",
-      "title": "Espanyol vs Getafe",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-30T17:00:00-03:00",
-      "show_from": "2026-11-30T09:00:00-03:00",
-      "show_until": "2026-11-30T20:30:00-03:00",
-      "channel_names": [
-        "ESPN 3"
-      ]
-    },
-    {
-      "id": "agenda-2026-11-30-benfica-famalicao",
-      "title": "Benfica vs Famalicão",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-11-30T17:15:00-03:00",
-      "show_from": "2026-11-30T09:15:00-03:00",
-      "show_until": "2026-11-30T20:45:00-03:00",
-      "channel_names": [
-        "DSports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-01-holstein-colonia",
       "title": "Holstein vs Colonia",
       "image": "imagenes/agenda.webp",
