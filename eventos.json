@@ -103,6 +103,61 @@
         "TNT Sports Premium",
         "ESPN Premium"
       ]
+    },
+    {
+      "id": "agenda-2026-12-07-spain-u17-argentina-u17",
+      "title": "Spain U17 vs Argentina U17",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-07T13:00:00-03:00",
+      "show_from": "2026-12-07T05:00:00-03:00",
+      "show_until": "2026-12-07T16:30:00-03:00",
+      "channel_names": [
+        "TyC Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-07-venezia-sassuolo",
+      "title": "Venezia vs Sassuolo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-07T14:30:00-03:00",
+      "show_from": "2026-12-07T06:30:00-03:00",
+      "show_until": "2026-12-07T18:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-07-fiorentina-cagliari",
+      "title": "Fiorentina vs Cagliari",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-07T16:45:00-03:00",
+      "show_from": "2026-12-07T08:45:00-03:00",
+      "show_until": "2026-12-07T20:15:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-07-sevilla-malaga",
+      "title": "Sevilla vs Málaga",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-07T17:00:00-03:00",
+      "show_from": "2026-12-07T09:00:00-03:00",
+      "show_until": "2026-12-07T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-regatas-atenas",
+      "title": "Regatas vs Atenas",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T22:05:00-03:00",
+      "show_from": "2026-12-09T14:05:00-03:00",
+      "show_until": "2026-12-10T01:35:00-03:00",
+      "channel_names": [
+        "TyC Sports"
+      ]
     }
   ]
 }
