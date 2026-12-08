@@ -3,50 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-07-spain-u17-argentina-u17",
-      "title": "Spain U17 vs Argentina U17",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-07T13:00:00-03:00",
-      "show_from": "2026-12-07T05:00:00-03:00",
-      "show_until": "2026-12-07T16:30:00-03:00",
-      "channel_names": [
-        "TyC Sports"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-07-venezia-sassuolo",
-      "title": "Venezia vs Sassuolo",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-07T14:30:00-03:00",
-      "show_from": "2026-12-07T06:30:00-03:00",
-      "show_until": "2026-12-07T18:00:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-07-fiorentina-cagliari",
-      "title": "Fiorentina vs Cagliari",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-07T16:45:00-03:00",
-      "show_from": "2026-12-07T08:45:00-03:00",
-      "show_until": "2026-12-07T20:15:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-07-sevilla-malaga",
-      "title": "Sevilla vs Málaga",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-07T17:00:00-03:00",
-      "show_from": "2026-12-07T09:00:00-03:00",
-      "show_until": "2026-12-07T20:30:00-03:00",
-      "channel_names": [
-        "DSports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-08-viking-feyenoord",
       "title": "Viking vs Feyenoord",
       "image": "imagenes/agenda.webp",
@@ -146,6 +102,116 @@
       ]
     },
     {
+      "id": "agenda-2026-12-09-real-betis-como",
+      "title": "Real Betis vs Como",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T14:45:00-03:00",
+      "show_from": "2026-12-09T06:45:00-03:00",
+      "show_until": "2026-12-09T18:15:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-slovan-bratislava-shakhtar-donetsk",
+      "title": "Slovan Bratislava vs Shakhtar Donetsk",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T14:45:00-03:00",
+      "show_from": "2026-12-09T06:45:00-03:00",
+      "show_until": "2026-12-09T18:15:00-03:00",
+      "channel_names": [
+        "Fox Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-rayo-vallecano-athletic-club",
+      "title": "Rayo Vallecano vs Athletic Club",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T16:00:00-03:00",
+      "show_from": "2026-12-09T08:00:00-03:00",
+      "show_until": "2026-12-09T19:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-arsenal-real-madrid",
+      "title": "Arsenal vs Real Madrid",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T17:00:00-03:00",
+      "show_from": "2026-12-09T09:00:00-03:00",
+      "show_until": "2026-12-09T20:30:00-03:00",
+      "channel_names": [
+        "Fox Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-borussia-dortmund-internazionale",
+      "title": "Borussia Dortmund vs Internazionale",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T17:00:00-03:00",
+      "show_from": "2026-12-09T09:00:00-03:00",
+      "show_until": "2026-12-09T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-lask-fenerbahce",
+      "title": "LASK vs Fenerbahçe",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T17:00:00-03:00",
+      "show_from": "2026-12-09T09:00:00-03:00",
+      "show_until": "2026-12-09T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 3"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-lens-bod-glimt",
+      "title": "Lens vs Bodø/Glimt",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T17:00:00-03:00",
+      "show_from": "2026-12-09T09:00:00-03:00",
+      "show_until": "2026-12-09T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 4"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-psv-atletico-de-madrid",
+      "title": "PSV vs Atlético de Madrid",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T17:00:00-03:00",
+      "show_from": "2026-12-09T09:00:00-03:00",
+      "show_until": "2026-12-09T20:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-argentina-francia",
+      "title": "Argentina vs Francia",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T19:00:00-03:00",
+      "show_from": "2026-12-09T11:00:00-03:00",
+      "show_until": "2026-12-09T22:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-09-argentina-china",
+      "title": "Argentina vs China",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-09T21:30:00-03:00",
+      "show_from": "2026-12-09T13:30:00-03:00",
+      "show_until": "2026-12-10T01:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
       "id": "agenda-2026-12-09-regatas-atenas",
       "title": "Regatas vs Atenas",
       "image": "imagenes/agenda.webp",
@@ -154,6 +220,105 @@
       "show_until": "2026-12-10T01:35:00-03:00",
       "channel_names": [
         "TyC Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-az-sturm-graz",
+      "title": "AZ vs Sturm Graz",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T14:45:00-03:00",
+      "show_from": "2026-12-10T06:45:00-03:00",
+      "show_until": "2026-12-10T18:15:00-03:00",
+      "channel_names": [
+        "ESPN 4"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-hapoel-be-er-sheva-juventus",
+      "title": "Hapoel Be'er Sheva vs Juventus",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T14:45:00-03:00",
+      "show_from": "2026-12-10T06:45:00-03:00",
+      "show_until": "2026-12-10T18:15:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-jagiellonia-bia-ystok-crystal-palace",
+      "title": "Jagiellonia Białystok vs Crystal Palace",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T14:45:00-03:00",
+      "show_from": "2026-12-10T06:45:00-03:00",
+      "show_until": "2026-12-10T18:15:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-marseille-celta-de-vigo",
+      "title": "Marseille vs Celta de Vigo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T14:45:00-03:00",
+      "show_from": "2026-12-10T06:45:00-03:00",
+      "show_until": "2026-12-10T18:15:00-03:00",
+      "channel_names": [
+        "ESPN 3"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-bayer-04-leverkusen-besiktas",
+      "title": "Bayer 04 Leverkusen vs Beşiktaş",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T17:00:00-03:00",
+      "show_from": "2026-12-10T09:00:00-03:00",
+      "show_until": "2026-12-10T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 4"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-benfica-ofi",
+      "title": "Benfica vs OFI",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T17:00:00-03:00",
+      "show_from": "2026-12-10T09:00:00-03:00",
+      "show_until": "2026-12-10T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-lyon-union-saint-gilloise",
+      "title": "Lyon vs Union Saint-Gilloise",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T17:00:00-03:00",
+      "show_from": "2026-12-10T09:00:00-03:00",
+      "show_until": "2026-12-10T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 3"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-milan-sunderland",
+      "title": "Milan vs Sunderland",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T17:00:00-03:00",
+      "show_from": "2026-12-10T09:00:00-03:00",
+      "show_until": "2026-12-10T20:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-10-argentina-gran-bretana",
+      "title": "Argentina vs Gran Bretaña",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-10T19:00:00-03:00",
+      "show_from": "2026-12-10T11:00:00-03:00",
+      "show_until": "2026-12-10T22:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
       ]
     }
   ]
