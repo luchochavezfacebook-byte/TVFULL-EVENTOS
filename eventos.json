@@ -221,6 +221,40 @@
       "channel_names": [
         "ESPN 2"
       ]
+    },
+    {
+      "id": "agenda-2026-12-12-manchester-city-chelsea",
+      "title": "Manchester City vs Chelsea",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T14:30:00-03:00",
+      "show_from": "2026-12-12T06:30:00-03:00",
+      "show_until": "2026-12-12T18:00:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-12-como-bologna",
+      "title": "Como vs Bologna",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T16:45:00-03:00",
+      "show_from": "2026-12-12T08:45:00-03:00",
+      "show_until": "2026-12-12T20:15:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-12-rosario-central-river-plate",
+      "title": "Rosario Central vs River Plate",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T19:00:00-03:00",
+      "show_from": "2026-12-12T11:00:00-03:00",
+      "show_until": "2026-12-12T22:30:00-03:00",
+      "channel_names": [
+        "TNT Sports",
+        "ESPN Premium"
+      ]
     }
   ]
 }
