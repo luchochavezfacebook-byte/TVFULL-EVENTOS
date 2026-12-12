@@ -3,6 +3,17 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
+      "id": "agenda-2026-12-12-villarreal-rayo-vallecano",
+      "title": "Villarreal vs Rayo Vallecano",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T12:15:00-03:00",
+      "show_from": "2026-12-12T04:15:00-03:00",
+      "show_until": "2026-12-12T15:45:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
       "id": "agenda-2026-12-12-manchester-city-chelsea",
       "title": "Manchester City vs Chelsea",
       "image": "imagenes/agenda.webp",
@@ -11,6 +22,17 @@
       "show_until": "2026-12-12T18:00:00-03:00",
       "channel_names": [
         "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-12-velez-sonder",
+      "title": "Vélez vs Sonder",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T15:00:00-03:00",
+      "show_from": "2026-12-12T07:00:00-03:00",
+      "show_until": "2026-12-12T18:30:00-03:00",
+      "channel_names": [
+        "Fox Sports 2"
       ]
     },
     {
@@ -25,6 +47,17 @@
       ]
     },
     {
+      "id": "agenda-2026-12-12-ferro-monteros",
+      "title": "Ferro vs Monteros",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T18:00:00-03:00",
+      "show_from": "2026-12-12T10:00:00-03:00",
+      "show_until": "2026-12-12T21:30:00-03:00",
+      "channel_names": [
+        "Fox Sports 2"
+      ]
+    },
+    {
       "id": "agenda-2026-12-12-rosario-central-river-plate",
       "title": "Rosario Central vs River Plate",
       "image": "imagenes/agenda.webp",
@@ -34,6 +67,28 @@
       "channel_names": [
         "TNT Sports",
         "ESPN Premium"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-12-brasil-argentina",
+      "title": "Brasil vs Argentina",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T20:00:00-03:00",
+      "show_from": "2026-12-12T12:00:00-03:00",
+      "show_until": "2026-12-12T23:30:00-03:00",
+      "channel_names": [
+        "Fox Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-12-san-lorenzo-boca-juniors",
+      "title": "San Lorenzo vs Boca Juniors",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-12T21:00:00-03:00",
+      "show_from": "2026-12-12T13:00:00-03:00",
+      "show_until": "2026-12-13T00:30:00-03:00",
+      "channel_names": [
+        "Fox Sports 2"
       ]
     },
     {
@@ -70,6 +125,39 @@
       ]
     },
     {
+      "id": "agenda-2026-12-13-spain-u17-italy-u17",
+      "title": "Spain U17 vs Italy U17",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-13T13:00:00-03:00",
+      "show_from": "2026-12-13T05:00:00-03:00",
+      "show_until": "2026-12-13T16:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-13-real-sociedad-getafe",
+      "title": "Real Sociedad vs Getafe",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-13T14:30:00-03:00",
+      "show_from": "2026-12-13T06:30:00-03:00",
+      "show_until": "2026-12-13T18:00:00-03:00",
+      "channel_names": [
+        "DSports 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-13-sonder-waiwen",
+      "title": "Sonder vs Waiwen",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-13T15:00:00-03:00",
+      "show_from": "2026-12-13T07:00:00-03:00",
+      "show_until": "2026-12-13T18:30:00-03:00",
+      "channel_names": [
+        "Fox Sports"
+      ]
+    },
+    {
       "id": "agenda-2026-12-13-napoli-milan",
       "title": "Napoli vs Milan",
       "image": "imagenes/agenda.webp",
@@ -89,6 +177,17 @@
       "show_until": "2026-12-13T20:30:00-03:00",
       "channel_names": [
         "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-13-boca-juniors-river-plate",
+      "title": "Boca Juniors vs River Plate",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-13T21:00:00-03:00",
+      "show_from": "2026-12-13T13:00:00-03:00",
+      "show_until": "2026-12-14T00:30:00-03:00",
+      "channel_names": [
+        "Fox Sports"
       ]
     },
     {
