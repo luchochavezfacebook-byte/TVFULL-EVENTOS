@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-12-villarreal-rayo-vallecano",
-      "title": "Villarreal vs Rayo Vallecano",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-12T12:15:00-03:00",
-      "show_from": "2026-12-12T04:15:00-03:00",
-      "show_until": "2026-12-12T15:45:00-03:00",
-      "channel_names": [
-        "DSports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-12-manchester-city-chelsea",
       "title": "Manchester City vs Chelsea",
       "image": "imagenes/agenda.webp",
@@ -191,6 +180,17 @@
       ]
     },
     {
+      "id": "agenda-2026-12-14-espanyol-celta-de-vigo",
+      "title": "Espanyol vs Celta de Vigo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-14T17:00:00-03:00",
+      "show_from": "2026-12-14T09:00:00-03:00",
+      "show_until": "2026-12-14T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
       "id": "agenda-2026-12-14-rcd-espanyol-celta-de-vigo",
       "title": "RCD Espanyol vs Celta de Vigo",
       "image": "imagenes/agenda.webp",
@@ -199,6 +199,39 @@
       "show_until": "2026-12-14T20:30:00-03:00",
       "channel_names": [
         "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-14-benfica-sporting-braga",
+      "title": "Benfica vs Sporting Braga",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-14T17:15:00-03:00",
+      "show_from": "2026-12-14T09:15:00-03:00",
+      "show_until": "2026-12-14T20:45:00-03:00",
+      "channel_names": [
+        "DSports 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-15-bologna-palermo",
+      "title": "Bologna vs Palermo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-15T17:00:00-03:00",
+      "show_from": "2026-12-15T09:00:00-03:00",
+      "show_until": "2026-12-15T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-15-manchester-city-bradford-city",
+      "title": "Manchester City vs Bradford City",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-15T17:00:00-03:00",
+      "show_from": "2026-12-15T09:00:00-03:00",
+      "show_until": "2026-12-15T20:30:00-03:00",
+      "channel_names": [
+        "ESPN"
       ]
     }
   ]
