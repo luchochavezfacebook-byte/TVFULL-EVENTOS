@@ -58,6 +58,39 @@
       ]
     },
     {
+      "id": "agenda-2026-12-16-liverpool-bournemouth",
+      "title": "Liverpool vs Bournemouth",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-16T17:00:00-03:00",
+      "show_from": "2026-12-16T09:00:00-03:00",
+      "show_until": "2026-12-16T20:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-16-napoli-fiorentina",
+      "title": "Napoli vs Fiorentina",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-16T17:00:00-03:00",
+      "show_from": "2026-12-16T09:00:00-03:00",
+      "show_until": "2026-12-16T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-16-roma-real-madrid",
+      "title": "Roma vs Real Madrid",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-16T17:00:00-03:00",
+      "show_from": "2026-12-16T09:00:00-03:00",
+      "show_until": "2026-12-16T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 4"
+      ]
+    },
+    {
       "id": "agenda-2026-12-16-penarol-boca-juniors",
       "title": "Peñarol vs Boca Juniors",
       "image": "imagenes/agenda.webp",
