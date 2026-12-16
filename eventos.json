@@ -3,28 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-15-bologna-palermo",
-      "title": "Bologna vs Palermo",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-15T17:00:00-03:00",
-      "show_from": "2026-12-15T09:00:00-03:00",
-      "show_until": "2026-12-15T20:30:00-03:00",
-      "channel_names": [
-        "DSports"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-15-manchester-city-bradford-city",
-      "title": "Manchester City vs Bradford City",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-15T17:00:00-03:00",
-      "show_from": "2026-12-15T09:00:00-03:00",
-      "show_until": "2026-12-15T20:30:00-03:00",
-      "channel_names": [
-        "ESPN"
-      ]
-    },
-    {
       "id": "agenda-2026-12-16-liverpool-bournemouth",
       "title": "Liverpool vs Bournemouth",
       "image": "imagenes/agenda.webp",
