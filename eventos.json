@@ -3,47 +3,25 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-16-liverpool-bournemouth",
-      "title": "Liverpool vs Bournemouth",
+      "id": "agenda-2026-12-17-panathinaikos-brighton",
+      "title": "Panathinaikos vs Brighton",
       "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-16T17:00:00-03:00",
-      "show_from": "2026-12-16T09:00:00-03:00",
-      "show_until": "2026-12-16T20:30:00-03:00",
+      "starts_at": "2026-12-17T17:00:00-03:00",
+      "show_from": "2026-12-17T09:00:00-03:00",
+      "show_until": "2026-12-17T20:30:00-03:00",
       "channel_names": [
-        "ESPN"
+        "ESPN 3"
       ]
     },
     {
-      "id": "agenda-2026-12-16-napoli-fiorentina",
-      "title": "Napoli vs Fiorentina",
+      "id": "agenda-2026-12-21-boca-juniors-ferro-carril-oeste",
+      "title": "Boca Juniors vs Ferro Carril Oeste",
       "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-16T17:00:00-03:00",
-      "show_from": "2026-12-16T09:00:00-03:00",
-      "show_until": "2026-12-16T20:30:00-03:00",
+      "starts_at": "2026-12-21T20:05:00-03:00",
+      "show_from": "2026-12-21T12:05:00-03:00",
+      "show_until": "2026-12-21T23:35:00-03:00",
       "channel_names": [
         "DSports"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-16-roma-real-madrid",
-      "title": "Roma vs Real Madrid",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-16T17:00:00-03:00",
-      "show_from": "2026-12-16T09:00:00-03:00",
-      "show_until": "2026-12-16T20:30:00-03:00",
-      "channel_names": [
-        "ESPN 4"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-16-penarol-boca-juniors",
-      "title": "Peñarol vs Boca Juniors",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-16T22:00:00-03:00",
-      "show_from": "2026-12-16T14:00:00-03:00",
-      "show_until": "2026-12-17T01:30:00-03:00",
-      "channel_names": [
-        "TyC Sports"
       ]
     }
   ]
