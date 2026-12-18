@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-17-panathinaikos-brighton",
-      "title": "Panathinaikos vs Brighton",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-17T17:00:00-03:00",
-      "show_from": "2026-12-17T09:00:00-03:00",
-      "show_until": "2026-12-17T20:30:00-03:00",
-      "channel_names": [
-        "ESPN 3"
-      ]
-    },
-    {
       "id": "agenda-2026-12-19-brentford-newcastle-united",
       "title": "Brentford vs Newcastle United",
       "image": "imagenes/agenda.webp",
