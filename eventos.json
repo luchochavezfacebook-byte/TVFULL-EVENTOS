@@ -3,6 +3,39 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
+      "id": "agenda-2026-12-21-rio-ave-benfica",
+      "title": "Rio Ave vs Benfica",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-21T15:45:00-03:00",
+      "show_from": "2026-12-21T07:45:00-03:00",
+      "show_until": "2026-12-21T19:15:00-03:00",
+      "channel_names": [
+        "DSports 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-21-athletic-club-real-betis",
+      "title": "Athletic Club vs Real Betis",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-21T17:00:00-03:00",
+      "show_from": "2026-12-21T09:00:00-03:00",
+      "show_until": "2026-12-21T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-21-famalicao-fc-porto",
+      "title": "Famalicão vs FC Porto",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-21T17:45:00-03:00",
+      "show_from": "2026-12-21T09:45:00-03:00",
+      "show_until": "2026-12-21T21:15:00-03:00",
+      "channel_names": [
+        "DSports 2"
+      ]
+    },
+    {
       "id": "agenda-2026-12-21-boca-juniors-ferro-carril-oeste",
       "title": "Boca Juniors vs Ferro Carril Oeste",
       "image": "imagenes/agenda.webp",
@@ -11,6 +44,28 @@
       "show_until": "2026-12-21T23:35:00-03:00",
       "channel_names": [
         "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-22-internazionale-lazio",
+      "title": "Internazionale vs Lazio",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-22T17:00:00-03:00",
+      "show_from": "2026-12-22T09:00:00-03:00",
+      "show_until": "2026-12-22T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-22-lanus-san-lorenzo",
+      "title": "Lanús vs San Lorenzo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-22T22:05:00-03:00",
+      "show_from": "2026-12-22T14:05:00-03:00",
+      "show_until": "2026-12-23T01:35:00-03:00",
+      "channel_names": [
+        "TyC Sports"
       ]
     }
   ]
