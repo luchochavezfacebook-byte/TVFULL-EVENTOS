@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-22-internazionale-lazio",
-      "title": "Internazionale vs Lazio",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-22T17:00:00-03:00",
-      "show_from": "2026-12-22T09:00:00-03:00",
-      "show_until": "2026-12-22T20:30:00-03:00",
-      "channel_names": [
-        "DSports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-22-lanus-san-lorenzo",
       "title": "Lanús vs San Lorenzo",
       "image": "imagenes/agenda.webp",
@@ -22,6 +11,50 @@
       "show_until": "2026-12-23T01:35:00-03:00",
       "channel_names": [
         "TyC Sports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-25-san-antonio-spurs-new-york-knicks",
+      "title": "San Antonio Spurs vs New York Knicks",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-25T14:00:00-03:00",
+      "show_from": "2026-12-25T06:00:00-03:00",
+      "show_until": "2026-12-25T17:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-25-miami-heat-boston-celtics",
+      "title": "Miami Heat vs Boston Celtics",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-25T16:30:00-03:00",
+      "show_from": "2026-12-25T08:30:00-03:00",
+      "show_until": "2026-12-25T20:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-25-philadelphia-76ers-los-angeles-lakers",
+      "title": "Philadelphia 76ers vs Los Angeles Lakers",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-25T19:00:00-03:00",
+      "show_from": "2026-12-25T11:00:00-03:00",
+      "show_until": "2026-12-25T22:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-25-oklahoma-city-thunder-minnesota-timberwolves",
+      "title": "Oklahoma City Thunder vs Minnesota Timberwolves",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-25T22:00:00-03:00",
+      "show_from": "2026-12-25T14:00:00-03:00",
+      "show_until": "2026-12-26T01:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
       ]
     }
   ]
