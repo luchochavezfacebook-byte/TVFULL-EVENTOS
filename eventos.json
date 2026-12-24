@@ -69,6 +69,17 @@
       ]
     },
     {
+      "id": "agenda-2026-12-27-olimpico-quimsa",
+      "title": "Olímpico vs Quimsa",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-27T22:05:00-03:00",
+      "show_from": "2026-12-27T14:05:00-03:00",
+      "show_until": "2026-12-28T01:35:00-03:00",
+      "channel_names": [
+        "TyC Sports"
+      ]
+    },
+    {
       "id": "agenda-2026-12-28-porto-nacional",
       "title": "Porto vs Nacional",
       "image": "imagenes/agenda.webp",
@@ -77,6 +88,28 @@
       "show_until": "2026-12-28T21:15:00-03:00",
       "channel_names": [
         "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-28-ferro-carril-oeste-san-lorenzo",
+      "title": "Ferro Carril Oeste vs San Lorenzo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-28T20:05:00-03:00",
+      "show_from": "2026-12-28T12:05:00-03:00",
+      "show_until": "2026-12-28T23:35:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-28-platense-boca-juniors",
+      "title": "Platense vs Boca Juniors",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-28T22:05:00-03:00",
+      "show_from": "2026-12-28T14:05:00-03:00",
+      "show_until": "2026-12-29T01:35:00-03:00",
+      "channel_names": [
+        "TyC Sports"
       ]
     },
     {
