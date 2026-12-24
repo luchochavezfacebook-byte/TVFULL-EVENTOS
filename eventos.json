@@ -67,6 +67,28 @@
       "channel_names": [
         "ESPN"
       ]
+    },
+    {
+      "id": "agenda-2026-12-28-porto-nacional",
+      "title": "Porto vs Nacional",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-28T17:45:00-03:00",
+      "show_from": "2026-12-28T09:45:00-03:00",
+      "show_until": "2026-12-28T21:15:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2026-12-29-benfica-sporting-cp",
+      "title": "Benfica vs Sporting CP",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-29T17:45:00-03:00",
+      "show_from": "2026-12-29T09:45:00-03:00",
+      "show_until": "2026-12-29T21:15:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
     }
   ]
 }
