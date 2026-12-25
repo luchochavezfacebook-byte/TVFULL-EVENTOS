@@ -69,6 +69,17 @@
       ]
     },
     {
+      "id": "agenda-2026-12-27-al-nassr-al-wasl",
+      "title": "Al Nassr vs Al Wasl",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2026-12-27T13:00:00-03:00",
+      "show_from": "2026-12-27T05:00:00-03:00",
+      "show_until": "2026-12-27T16:30:00-03:00",
+      "channel_names": [
+        "ESPN 3"
+      ]
+    },
+    {
       "id": "agenda-2026-12-27-olimpico-quimsa",
       "title": "Olímpico vs Quimsa",
       "image": "imagenes/agenda.webp",
