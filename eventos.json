@@ -3,28 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-25-san-antonio-spurs-new-york-knicks",
-      "title": "San Antonio Spurs vs New York Knicks",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-25T14:00:00-03:00",
-      "show_from": "2026-12-25T06:00:00-03:00",
-      "show_until": "2026-12-25T17:30:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
-      "id": "agenda-2026-12-25-miami-heat-boston-celtics",
-      "title": "Miami Heat vs Boston Celtics",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-25T16:30:00-03:00",
-      "show_from": "2026-12-25T08:30:00-03:00",
-      "show_until": "2026-12-25T20:00:00-03:00",
-      "channel_names": [
-        "ESPN 2"
-      ]
-    },
-    {
       "id": "agenda-2026-12-25-philadelphia-76ers-los-angeles-lakers",
       "title": "Philadelphia 76ers vs Los Angeles Lakers",
       "image": "imagenes/agenda.webp",
