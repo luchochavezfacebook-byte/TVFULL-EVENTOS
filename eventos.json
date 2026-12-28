@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-27-olimpico-quimsa",
-      "title": "Olímpico vs Quimsa",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-27T22:05:00-03:00",
-      "show_from": "2026-12-27T14:05:00-03:00",
-      "show_until": "2026-12-28T01:35:00-03:00",
-      "channel_names": [
-        "TyC Sports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-28-porto-nacional",
       "title": "Porto vs Nacional",
       "image": "imagenes/agenda.webp",
