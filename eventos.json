@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2026-12-28-platense-boca-juniors",
-      "title": "Platense vs Boca Juniors",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2026-12-28T22:05:00-03:00",
-      "show_from": "2026-12-28T14:05:00-03:00",
-      "show_until": "2026-12-29T01:35:00-03:00",
-      "channel_names": [
-        "TyC Sports"
-      ]
-    },
-    {
       "id": "agenda-2026-12-29-benfica-sporting-cp",
       "title": "Benfica vs Sporting CP",
       "image": "imagenes/agenda.webp",
