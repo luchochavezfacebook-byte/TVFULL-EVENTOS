@@ -111,6 +111,226 @@
       "channel_names": [
         "ESPN"
       ]
+    },
+    {
+      "id": "agenda-2027-01-03-internazionale-sassuolo",
+      "title": "Internazionale vs Sassuolo",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T08:30:00-03:00",
+      "show_from": "2027-01-03T00:30:00-03:00",
+      "show_until": "2027-01-03T12:00:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-villarreal-sevilla",
+      "title": "Villarreal vs Sevilla",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T10:00:00-03:00",
+      "show_from": "2027-01-03T02:00:00-03:00",
+      "show_until": "2027-01-03T13:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-chelsea-newcastle-united",
+      "title": "Chelsea vs Newcastle United",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T11:00:00-03:00",
+      "show_from": "2027-01-03T03:00:00-03:00",
+      "show_until": "2027-01-03T14:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-como-lecce",
+      "title": "Como vs Lecce",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T11:00:00-03:00",
+      "show_from": "2027-01-03T03:00:00-03:00",
+      "show_until": "2027-01-03T14:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-real-madrid-getafe",
+      "title": "Real Madrid vs Getafe",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T12:15:00-03:00",
+      "show_from": "2027-01-03T04:15:00-03:00",
+      "show_until": "2027-01-03T15:45:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-manchester-city-tottenham-hotspur",
+      "title": "Manchester City vs Tottenham Hotspur",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T13:30:00-03:00",
+      "show_from": "2027-01-03T05:30:00-03:00",
+      "show_until": "2027-01-03T17:00:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-malaga-elche",
+      "title": "Málaga vs Elche",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T14:30:00-03:00",
+      "show_from": "2027-01-03T06:30:00-03:00",
+      "show_until": "2027-01-03T18:00:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-racing-de-santander-athletic-club",
+      "title": "Racing de Santander vs Athletic Club",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T14:30:00-03:00",
+      "show_from": "2027-01-03T06:30:00-03:00",
+      "show_until": "2027-01-03T18:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-bologna-juventus",
+      "title": "Bologna vs Juventus",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T16:45:00-03:00",
+      "show_from": "2027-01-03T08:45:00-03:00",
+      "show_until": "2027-01-03T20:15:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-lens-paris-saint-germain",
+      "title": "Lens vs Paris Saint-Germain",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T16:45:00-03:00",
+      "show_from": "2027-01-03T08:45:00-03:00",
+      "show_until": "2027-01-03T20:15:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-03-celta-de-vigo-deportivo-de-a-coruna",
+      "title": "Celta de Vigo vs Deportivo de A Coruña",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-03T17:00:00-03:00",
+      "show_from": "2027-01-03T09:00:00-03:00",
+      "show_until": "2027-01-03T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 3"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-04-espana-argentina",
+      "title": "España vs Argentina",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-04T03:30:00-03:00",
+      "show_from": "2027-01-03T19:30:00-03:00",
+      "show_until": "2027-01-04T07:00:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-04-betis-alaves",
+      "title": "Betis vs Alavés",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-04T17:00:00-03:00",
+      "show_from": "2027-01-04T09:00:00-03:00",
+      "show_until": "2027-01-04T20:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-05-genoa-monza",
+      "title": "Genoa vs Monza",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-05T14:30:00-03:00",
+      "show_from": "2027-01-05T06:30:00-03:00",
+      "show_until": "2027-01-05T18:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-05-venezia-roma",
+      "title": "Venezia vs Roma",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-05T14:30:00-03:00",
+      "show_from": "2027-01-05T06:30:00-03:00",
+      "show_until": "2027-01-05T18:00:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-05-nottingham-forest-hull-city",
+      "title": "Nottingham Forest vs Hull City",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-05T16:30:00-03:00",
+      "show_from": "2027-01-05T08:30:00-03:00",
+      "show_until": "2027-01-05T20:00:00-03:00",
+      "channel_names": [
+        "ESPN 4"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-05-porto-benfica",
+      "title": "Porto vs Benfica",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-05T17:00:00-03:00",
+      "show_from": "2027-01-05T09:00:00-03:00",
+      "show_until": "2027-01-05T20:30:00-03:00",
+      "channel_names": [
+        "DSports"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-05-rayo-majadahonda-atletico-madrid",
+      "title": "Rayo Majadahonda vs Atlético Madrid",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-05T17:00:00-03:00",
+      "show_from": "2027-01-05T09:00:00-03:00",
+      "show_until": "2027-01-05T20:30:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-06-atalanta-como",
+      "title": "Atalanta vs Como",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-06T14:00:00-03:00",
+      "show_from": "2027-01-06T06:00:00-03:00",
+      "show_until": "2027-01-06T17:30:00-03:00",
+      "channel_names": [
+        "ESPN"
+      ]
+    },
+    {
+      "id": "agenda-2027-01-06-thunder-76ers",
+      "title": "Thunder vs 76ers",
+      "image": "imagenes/agenda.webp",
+      "starts_at": "2027-01-06T21:30:00-03:00",
+      "show_from": "2027-01-06T13:30:00-03:00",
+      "show_until": "2027-01-07T01:00:00-03:00",
+      "channel_names": [
+        "ESPN 2"
+      ]
     }
   ]
 }
