@@ -3,17 +3,6 @@
   "timezone": "America/Argentina/Buenos_Aires",
   "events": [
     {
-      "id": "agenda-2027-01-01-leeds-united-everton",
-      "title": "Leeds United vs Everton",
-      "image": "imagenes/agenda.webp",
-      "starts_at": "2027-01-01T17:00:00-03:00",
-      "show_from": "2027-01-01T09:00:00-03:00",
-      "show_until": "2027-01-01T20:30:00-03:00",
-      "channel_names": [
-        "ESPN"
-      ]
-    },
-    {
       "id": "agenda-2027-01-02-cagliari-genoa",
       "title": "Cagliari vs Genoa",
       "image": "imagenes/agenda.webp",
